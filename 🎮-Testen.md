@@ -1,0 +1,1 @@
+Tijdens het bouwen heb ik enorm veel getest. Ik heb zelf nauwelijks eerder gewerkt met JavaScript en moest dus constant testen om te kijken of alles werkte. In het begin werkte veel dingen niet, ook mijn media queries niet. Na veel aanpassingen en opnieuw te testen, werkt alles zoals ik het wilde.
