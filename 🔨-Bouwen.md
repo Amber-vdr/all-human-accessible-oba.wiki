@@ -8,7 +8,7 @@ Hierna ben ik begonnen met de content. Omdat ik deze user story heb gekozen: #12
 
 Vervolgens heb ik gewerkt aan de recent geleende boeken. Dit is een beetje hetzelfde als de boekentips. Ook hier heb ik een Youtube tutorial voor gevolgd. Maar in plaats van dat je er doorheen kan klikken met de knoppen zoals bij de boekentips, gaat het automatisch. Dit is weer gedaan met Javascript.
 
-Als laatste stap heb ik een footer gemaakt. Hierin zie je andere belangrijke informatie wat de oba ook aanbiedt, denk hierbij aan contact en sociale media.
+Als laatste stap heb ik een footer gemaakt. Hierin zie je andere belangrijke informatie wat de oba ook aanbiedt, denk hierbij aan contact en sociale media. De gehele website is responsive, dus het werk ook op de mobiel.
 
-De gehele website is responsive, dus het werk ook op de mobiel.
+Deze sprint stond accessibility geheel centraal en was het ook belangrijk om dit toe te passen binnen het project van de oba. Als accessibility heb ik voor een aantal dingen icoontjes gebruikt. Stel je wilt naar je profiel instellingen, dan klik je op de gebruiker symbool, stel je wilt uitloggen, dan klik je op de uitlog knop. Wil je meer informatie? Dan klik je op de info knop. Dit heb ik ook gedaan voor de mobiele versie. Ik wil nog een knop toevoegen om het contrast van de website aan te kunnen passen, zodat mensen die kleurenblind zijn ook de website gemakkelijk kunnen gebruiken.
 
